@@ -30,10 +30,10 @@ This analogy came to me while looking through one of the references for Kayvon
 Fatahalian's 2011 CMU _Graphics and Imaging Architectures_ course (a very
 introductory reference on GPUs:
 
-❝An important development from this evolution of text
+> ❝An important development from this evolution of text
 processing was the ability to display the output from
 multiple applications simultaneously in different regions
-of the display, termedwindows[21], [22]. This was the
+of the display, termed _windows_. This was the
 beginning of the graphics equivalent of CPU multiprogramming
 where multiple applications could not only
 time-share the CPU and space-share system memory but
