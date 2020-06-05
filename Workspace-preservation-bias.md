@@ -58,4 +58,28 @@ The analogy to computer spacetime would therefore be:
 - Space-sharing (human memory/speech act display)
 - Time-sharing (brain/speech processor)
 
-Try to go back and replace computer processing/display with human processing/speech.
+> Try to go back and replace computer processing/display with human processing/speech.
+
+- If preservationism only applies to space-sharing, and workspaces are a "spatial fact"…
+  (which is suggested not only by their taking up space but by their instability in time)
+- … then the aforementioned procedure of "exitting the workspace for a period of time"
+  would be analogous to "exitting speech for a period of time" (in some sense)
+- This is perhaps to be interpreted as commentary on one's relationship to any form of speech
+
+Some forms of speech which this would suggest may also display a similar useful capacity
+to 'leave for a period of time':
+
+- Writing long form on the internet
+  - We may for example become accustomed to the topics of writing, and our writing may become 'stale'
+    - We may discuss the same specific subtopics as if that was all there could be to discuss
+    - We may seek to "score well" by some misguided rubric (e.g. social web metrics, view count,
+      conveying a desirable self-impression, etc.)
+- Writing short form on social media
+  - This is already common: the 'hiatus' is used by social media users who complain of 'adaptation' to
+    stimuli
+- Interlocution with someone who is not engaging with our point, i.e. not accepting our reason
+  - This is objectively observable through someone's use of [evasion](https://en.wikipedia.org/wiki/Evasion_(ethics)),
+    also given away by '[weasel words](https://en.wikipedia.org/wiki/Weasel_word)', [equivocation](https://en.wikipedia.org/wiki/Equivocation), etc.
+
+Note that if these are unavoidable, then the appropriate response is to exit without return [to the space of speech acts],
+and it is assumed here that (particularly when the self is the speech actor) the bias will fade upon return.
