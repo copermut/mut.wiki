@@ -42,4 +42,4 @@ display output. At the time this capability was rather
 unique, as many application areas (simulation, mechanical
 design, etc.) used a single, dedicated application at a time.❞
 
-— Blyte (2008) [Rise of the Graphics Processor](https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15869-f11/www/readings/blythe08_riseofgpu.pdf))
+— Blyte (2008) [Rise of the Graphics Processor](https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15869-f11/www/readings/blythe08_riseofgpu.pdf)
