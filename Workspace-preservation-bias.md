@@ -44,4 +44,18 @@ The above passage from Blythe distinguishes:
 - Space-sharing (system memory/system display)
 - Time-sharing (CPU/graphics processor)
 
-This is reminiscent of preservationism, in which
+This is reminiscent of [[Preservationism]], in which reasons for a belief are
+proposed to be _preserved_ when someone comes to know something through
+telling another person what they know (and in so doing, providing a conclusive reason
+for their belief in what they know).
+
+- Preservationism proposes that a speech act ("telling") from a teller (`T`) to
+  an addressee (`A`) preserves `T`'s reason for belief (`R`).
+- By "preserves `T`'s reason for belief", we mean that `T` possesses `R`,
+  and after telling `A` what they know, `A` also possesses `R`.
+
+The analogy to computer spacetime would therefore be:
+- Space-sharing (human memory/speech act display)
+- Time-sharing (brain/speech processor)
+
+Try to go back and replace computer processing/display with human processing/speech.
