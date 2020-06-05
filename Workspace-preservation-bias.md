@@ -36,4 +36,12 @@ display output. At the time this capability was rather
 unique, as many application areas (simulation, mechanical
 design, etc.) used a single, dedicated application at a time.❞
 
-— Blyte (2008) [Rise of the Graphics Processor](https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15869-f11/www/readings/blythe08_riseofgpu.pdf)
+— Blythe (2008) [Rise of the Graphics Processor](https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15869-f11/www/readings/blythe08_riseofgpu.pdf)
+
+## Analogy to preservationism
+
+The above passage from Blythe distinguishes:
+- Space-sharing (system memory/system display)
+- Time-sharing (CPU/graphics processor)
+
+This is reminiscent of preservationism, in which
